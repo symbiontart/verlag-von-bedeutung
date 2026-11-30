@@ -52,6 +52,11 @@
   .zitate { border-left: 2px solid var(--rule); padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.8rem; justify-content: center; }
   .zitate p { font-style: italic; font-size: 0.95rem; color: var(--ink-2); }
 
+  /* Neu */
+  .neu { margin-top: 1.8rem; padding: 0.2rem 1.5rem 0.4rem; border: 1px solid var(--accent); border-radius: 3px; background: #f2f6fb; }
+  .neu .gruppe-kopf h3 { font-family: var(--sans); font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: #fff; background: var(--accent); padding: 0.35em 0.8em; }
+  @media (max-width: 720px) { .neu { padding-inline: 1rem; } }
+
   /* Regal */
   .gruppe { padding-block: 2rem 0.6rem; }
   .gruppe-kopf { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
@@ -352,6 +357,19 @@
       <div class="zitate">
         <p>What emerges would not have been written by either side alone. That is not a shortcoming. It is the method. Our works are non-fiction: documented where data exists, and consistently thought onward where the data runs out.</p>
       </div>
+    </section>
+
+    <section class="gruppe neu">
+      <div class="gruppe-kopf"><h3>New</h3><span>Our next book.</span></div>
+
+      <article class="buch">
+        <div class="cover"><img src="../img/cover_1550_en_prov.jpg" alt="1550 Nanometers, cover"></div>
+        <div>
+          <h4 class="titel">1550 Nanometers <span class="status da">Coming soon</span></h4>
+          <p class="ut">The light network the machine world is built on</p>
+          <p class="text">Undersea fiber cables have become pawns in international conflicts, data centers are suddenly unwelcome in the neighborhood, and today's cryptography has an expiration date. Behind all three headlines lies a network of glass, thin as a hair. It carries the world and speaks in a color no eye can see. This book makes it visible.</p>
+        </div>
+      </article>
     </section>
 
     <section class="gruppe">
