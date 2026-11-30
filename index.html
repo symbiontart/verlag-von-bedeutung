@@ -52,6 +52,11 @@
   .zitate { border-left: 2px solid var(--rule); padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.8rem; justify-content: center; }
   .zitate p { font-style: italic; font-size: 0.95rem; color: var(--ink-2); }
 
+  /* Neu */
+  .neu { margin-top: 1.8rem; padding: 0.2rem 1.5rem 0.4rem; border: 1px solid var(--accent); border-radius: 3px; background: #f2f6fb; }
+  .neu .gruppe-kopf h3 { font-family: var(--sans); font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: #fff; background: var(--accent); padding: 0.35em 0.8em; }
+  @media (max-width: 720px) { .neu { padding-inline: 1rem; } }
+
   /* Regal */
   .gruppe { padding-block: 2rem 0.6rem; }
   .gruppe-kopf { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
@@ -342,6 +347,19 @@
   </header>
   <div class="inner">
     <div class="fields">Kosmologie · Künstliche Intelligenz · Informationswissenschaften · Systemtheorie</div>
+
+    <section class="gruppe neu">
+      <div class="gruppe-kopf"><h3>Neu</h3><span>Unser nächstes Buch.</span></div>
+
+      <article class="buch">
+        <div class="cover"><img src="img/cover_1550_prov.jpg" alt="1550 Nanometer, Cover"></div>
+        <div>
+          <h4 class="titel">1550 Nanometer <span class="status da">Erscheint in Kürze</span></h4>
+          <p class="ut">Das Lichtnetz, auf dem die Maschinenwelt entsteht</p>
+          <p class="text">Die Glasfaserkabel der Ozeane werden zum Spielball internationaler Konflikte, Rechenzentren sind in den Nachbarschaften plötzlich unerwünscht, und die Kryptographie von heute hat ein Ablaufdatum. Hinter allen drei Nachrichten steht ein Netz aus Glas, dünn wie ein Haar. Es trägt die Welt und spricht in einer Farbe, die kein Auge sieht. Dieses Buch macht es sichtbar.</p>
+        </div>
+      </article>
+    </section>
 
     <section class="verlag">
       <div>
