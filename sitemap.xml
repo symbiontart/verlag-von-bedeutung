@@ -199,4 +199,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://verlagvonbedeutung.com/en/legal.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://verlagvonbedeutung.com/impressum.html" />
   </url>
+  <url>
+    <loc>https://verlagvonbedeutung.com/1550-nanometer.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://verlagvonbedeutung.com/1550-nanometer.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://verlagvonbedeutung.com/en/1550-nanometer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verlagvonbedeutung.com/1550-nanometer.html" />
+  </url>
+  <url>
+    <loc>https://verlagvonbedeutung.com/en/1550-nanometer.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://verlagvonbedeutung.com/1550-nanometer.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://verlagvonbedeutung.com/en/1550-nanometer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verlagvonbedeutung.com/1550-nanometer.html" />
+  </url>
 </urlset>
